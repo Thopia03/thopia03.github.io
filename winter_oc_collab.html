@@ -17,6 +17,25 @@
         .text-block p { margin-bottom: 1rem; line-height: 1.6; }
         .artist-card-link { text-decoration: none; color: inherit; display: block; }
         .artist-card-link:hover { color: inherit; }
+        /* Artist hat abgegeben (Grün) */
+        .artist-card.done {
+            background: rgba(46, 204, 113, 0.08);
+            border-color: #2ecc71;
+        }
+        .artist-card.done:hover {
+            box-shadow: 0 5px 15px rgba(46, 204, 113, 0.08);
+        }
+
+        /* Artist ist raus (Rot) */
+        .artist-card.dropped {
+            background: rgba(231, 76, 60, 0.12);
+            border-color: #e74c3c;
+            opacity: 0.75; /* Optional: lässt die Karte etwas in den Hintergrund treten */
+        }
+        .artist-card.dropped:hover {
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.35);
+        }
+
     </style>
 </head>
 
@@ -191,7 +210,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/z1cklein" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/zicklein.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Zicklein</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@z1cklein</span>
@@ -200,7 +219,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/creatrees" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/creatrees.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Creatrees</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@creatrees</span>
@@ -227,7 +246,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/just_a_drawing_carrot" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card dropped">
                         <img src="assets/img/collab/carrot.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Drawing Carrot</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@just_a_drawing_carrot</span>
@@ -236,7 +255,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/anamazingart2020" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/pfp_placeholder.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Just Ana</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@anamazingart2020</span>
@@ -245,7 +264,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/everiskascribbls" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/everiska.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Everiska</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@everiskascribbls</span>
@@ -254,7 +273,7 @@
                 </a>
                 
                 <a href="https://www.instagram.com/pastelflavoured" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/pastelflavoured.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">pastelflavoured</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@pastelflavoured</span>
@@ -272,7 +291,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/ginle_t" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/ginlet.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Gin Let</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@ginle_t</span>
@@ -281,7 +300,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/_lucia_kp_" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card dropped">
                         <img src="assets/img/collab/lucia.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">_lucia_kp_</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@_lucia_kp_</span>
@@ -299,7 +318,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/notaurelle" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/notaurelle.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Aurelia</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@notaurelle</span>
@@ -308,7 +327,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/senturosema" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/senturosema.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">senturosema</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@senturosema</span>
@@ -344,7 +363,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/_lynelfe_/" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/lynelfe.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Lynelfe</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@_lynelfe_</span>
@@ -353,7 +372,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/magikal_lika/" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/lika.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Magikal Lika</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@magikal_lika_</span>
