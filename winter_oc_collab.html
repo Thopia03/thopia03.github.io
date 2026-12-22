@@ -36,6 +36,48 @@
             box-shadow: 0 5px 15px rgba(231, 76, 60, 0.35);
         }
 
+        /* Social Media Rollout Kit - Copy Box */
+        .caption-box {
+            background: #121212;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #C77DFF;
+            margin-top: 1.5rem;
+        }
+
+        .caption-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid rgba(155, 93, 229, 0.3);
+        }
+
+        .caption-text {
+            white-space: pre-wrap; /* Behält alle Zeilenumbrüche exakt bei */
+            word-wrap: break-word;
+            color: #dddddd;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .copy-btn {
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.95rem;
+            margin-top: 0; /* Überschreibt das margin-top von .button */
+        }
+
+        .copy-btn.copied {
+            background: #2ecc71;
+            box-shadow: 0 0 12px rgba(46, 204, 113, 0.5);
+        }
+
     </style>
 </head>
 
@@ -156,17 +198,17 @@
                     </div>
                 </div>
                 <div class="timeline-item">
-                    <div class="timeline-dot"></div>
+                    <div class="timeline-dot" style="background-color: #555; box-shadow: none;"></div>
                     <div class="timeline-content">
                         <h3> Phase 3: full artwork deadline</h3>
-                        <span>Due date: 21. December • ⌛ ongoing</span>
+                        <span style="color: #aaa;">Due date: 21. December • ☑️ done</span>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot" style="background-color: #80e5ff; box-shadow: 0 0 15px #80e5ff;"></div>
                     <div class="timeline-content">
                         <h3 class="winter-highlight"> Launch: social media postings</h3>
-                        <span style="color: #80e5ff;">Due date: 23. / 24. December • ⬜ not started</span>
+                        <span style="color: #80e5ff;">Due date: 23. / 24. December • ⌛ ongoing</span>
                     </div>
                 </div>
             </div>
@@ -183,7 +225,7 @@
             <div class="artist-grid">
                 
                 <a href="https://www.instagram.com/der_nico_von_nebenan/" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/nico.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Nico / Thopia</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@der_nico_von_nebenan</span>
@@ -201,7 +243,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/harukayurina" target="_blank" class="artist-card-link">
-                    <div class="artist-card">
+                    <div class="artist-card done">
                         <img src="assets/img/collab/haruka.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Haruka</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@harukayurina</span>
@@ -309,7 +351,7 @@
                 </a>
 
                 <a href="https://www.instagram.com/nenayart" target="_blank" class="artist-card-link">
-                    <div class="artist-card dropped">
+                    <div class="artist-card">
                         <img src="assets/img/collab/nene.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">ImNene</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@nenayart</span>
@@ -340,7 +382,7 @@
                         <img src="assets/img/collab/momo.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Momo</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@iromomokun</span>
-                        <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: (Ryan + more?)</p>
+                        <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: /</p>
                     </div>
                 </a>
 
@@ -349,7 +391,7 @@
                         <img src="assets/img/collab/rosisatelier.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Rosi's Atelier</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@rosisatelier</span>
-                        <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: 5 OCs (Martian Diner)</p>
+                        <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: Tamed Rogue</p>
                     </div>
                 </a>
 
@@ -358,7 +400,7 @@
                         <img src="assets/img/collab/zerra.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Zerra aka Ivy</h3>
                         <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@wom4nsworld</span>
-                        <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: (Akari Izumi?)</p>
+                        <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: Akari & Masako</p>
                     </div>
                 </a>
 
@@ -375,7 +417,7 @@
                     <div class="artist-card done">
                         <img src="assets/img/collab/lika.jpg" alt="Profile Picture" class="artist-pfp">
                         <h3 style="margin: 0; color: #fff;">Magikal Lika</h3>
-                        <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@magikal_lika_</span>
+                        <span style="font-size: 0.9rem; color: #C77DFF; display: block; margin: 0.3rem 0;">@magikal_lika</span>
                         <p style="font-size: 0.85rem; color: #ccc; margin: 0;">OC: Lika</p>
                     </div>
                 </a>
@@ -384,22 +426,58 @@
         </section>
 
 
-        <section class="card introbox scrollAnimate" id="social">
+                <section class="card introbox scrollAnimate" id="social">
             <h2 style="color: #C77DFF; margin-bottom: 1.5rem;">📱 Social Media Rollout Kit</h2>
             <div class="text-block">
-                <p>Since this collaboration is mainly focused on Instagram, I'll (for now) provide everything necessary to post on this page, so you only need to copy & paste it! However, if many of you share any other social media page where you want to post this collab, I'm open for discussion!</p>
-                <p>More information will follow during the collaboration.</p>
-                <p> (Don't forget your own text :P) </p>
-                
-                <div style="background: #121212; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #C77DFF; margin-top: 1.5rem;">
-                    <h3 style="color: #fff; margin-bottom: 0.5rem;"> caption template</h3>
-                    <p style="color: #9B5DE5; font-weight: bold; margin-bottom: 0.5rem;">basic information:</p>
-                    <p style="color: #ccc; font-style: italic;">TBA</p>
-                    <p style="color: #9B5DE5; font-weight: bold; margin-bottom: 0.5rem;">artists & OCs:</p>
-                    <p style="color: #ccc; font-style: italic;">TBA <br> #WinterOCCollab2026 </p>
+                <p>Since this collaboration is mainly focused on Instagram, I'll provide everything necessary to post on this page, so you only need to copy & paste it! However, if many of you share any other social media page where you want to post this collab, I'm open for discussion!</p>
+                <p>(Don't forget to replace the first line with your own text :P)</p>
+
+                <div class="caption-box">
+                    <div class="caption-header">
+                        <h3 style="color: #fff; margin: 0;">Instagram Caption Template</h3>
+                        <button type="button" class="button copy-btn" id="copyBtn" onclick="copyCaption()">📋 Copy Caption</button>
+                    </div>
+
+                    <div id="captionText" class="caption-text">                       
+[Add your own text here! ✨]
+
+❄️ Welcome to the Winter OC Collab 2026! ❄️
+Over the past weeks, many amazing artists came together to bring our OCs into the winter season. From cozy moments to frosty adventures, we have put together some wonderful artworks for you to enjoy! Swipe through to see everyone's wonderful pieces and show them some love ^^
+
+A huge thank you to @lynn.doesart for creating the gorgeous collage background! 🤍
+
+🎨 Participating Artists & OCs:
+@der_nico_von_nebenan | Gianna Ramírez
+@lynn.doesart | Aura
+@harukayurina | Haruka
+@z1cklein | Celine & Aamon
+@creatrees | Nova
+@sketch.hamster | Liah & Aelya
+@chimmichydraws | Teigan & Keaton
+@anamazingart2020 | Yimmy
+@everiskascribbls | Idoras & Ranael
+@pastelflavoured | Lyrana
+@ginle_t | Yoi
+@notaurelle | Seraphine
+@senturosema | Althea
+@rosisatelier | 5 OCs (Martian Diner)
+@wom4nsworld | Akari Izumi
+@_lynelfe_ | Lynelda, Léon & Hyacinthe
+@magikal_lika | Lika
+
+@lauwarm.art | (OC Name)
+@nenayart | Spiderverse OCs
+
+❄️ Sadly, these participants couldn't finish their piece in time, but their art is still amazing - please check them out too!
+@just_a_drawing_carrot
+@_lucia_kp_
+@iromomokun
+
+#WinterOCCollab2026 #OC #ArtCollab</div>
                 </div>
             </div>
         </section>
+
         
         <section class="card introbox scrollAnimate" style="text-align: center; border: 1px solid #80e5ff; background: rgba(128, 229, 255, 0.05);">
             <p style="font-size: 1.1rem; color: #fff;">🙌 Thank you and everybody else that joined this collab - this wouldn't exist without your effort! Let's craft something beautiful together!❄️</p>
@@ -422,5 +500,48 @@
         </p>
         <p> © 2026 Thopia (Nico Rautert). All rights reserved. </p>
     </footer>
+
+
+        <script>
+        function copyCaption() {
+            const text = document.getElementById("captionText").innerText.trim();
+            const btn = document.getElementById("copyBtn");
+
+            function showSuccess() {
+                btn.innerText = "✅ Copied!";
+                btn.classList.add("copied");
+                setTimeout(() => {
+                    btn.innerText = "📋 Copy Caption";
+                    btn.classList.remove("copied");
+                }, 2500);
+            }
+
+            // Moderne Methode (funktioniert auf HTTPS / GitHub Pages)
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(showSuccess).catch(() => fallbackCopy(text, showSuccess));
+            } else {
+                fallbackCopy(text, showSuccess);
+            }
+        }
+
+        // Fallback für ältere Browser oder eingeschränkte In-App-Browser (z. B. Instagram)
+        function fallbackCopy(text, callback) {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            try {
+                document.execCommand("copy");
+                callback();
+            } catch (err) {
+                alert("Copying failed – please select and copy the text manually.");
+            }
+            document.body.removeChild(textarea);
+        }
+    </script>
+
 </body>
 </html>
