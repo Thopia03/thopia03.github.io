@@ -103,6 +103,7 @@
                 <li><a href="#theme"> Theme Details</a></li>
                 <li><a href="#roadmap"> Production Roadmap & Deadlines</a></li>
                 <li><a href="#artists"> Artist Overview</a></li>
+                <li><a href="#preview"> Collage Preview (Feedback)</a></li>
                 <li><a href="#social"> Social Media Rollout Kit</a></li>
             </ul>
         </section>
@@ -426,7 +427,66 @@
         </section>
 
 
-                <section class="card introbox scrollAnimate" id="social">
+        <!-- Collage Preview Gallery -->
+        <section class="card introbox" id="preview">
+            <h2 style="color: #C77DFF; margin-bottom: 1rem;">🖼️ Collage Preview (Final Feedback)</h2>
+            <div class="text-block">
+                <p>Please check your @handle and OCs and let me know if anything needs tweaking before the rollout.</p>
+            </div>
+
+            <div class="gallery-wrapper">
+                <div class="gallery-track" id="galleryTrack">
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 1 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_1.jpg" alt="Collage Slide 1" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 2 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_2.jpg" alt="Collage Slide 2" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 3 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_3.jpg" alt="Collage Slide 3" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 4 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_4.jpg" alt="Collage Slide 4" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 5 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_5.jpg" alt="Collage Slide 5" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 6 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_6.jpg" alt="Collage Slide 6" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 7 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_7.jpg" alt="Collage Slide 7" loading="lazy">
+                    </div>
+                    <div class="gallery-slide" onclick="openLightbox(this)">
+                        <span class="slide-badge">Slide 8 / 8</span>
+                        <img src="assets/img/collab_imgs/slide_8.jpg" alt="Collage Slide 8" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="gallery-controls">
+                    <button type="button" class="gallery-nav-btn" onclick="scrollGallery(-1)">← Prev</button>
+                    <span style="color: #aaa; font-size: 0.85rem;">Swipe or tap to zoom</span>
+                    <button type="button" class="gallery-nav-btn" onclick="scrollGallery(1)">Next →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vollbild-Lightbox (kann direkt darunter stehen) -->
+        <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+            <button type="button" class="lightbox-close" onclick="closeLightbox(event, true)">&times;</button>
+            <img id="lightboxImg" src="" alt="Full Preview">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+
+
+        <section class="card introbox scrollAnimate" id="social">
             <h2 style="color: #C77DFF; margin-bottom: 1.5rem;">📱 Social Media Rollout Kit</h2>
             <div class="text-block">
                 <p>Since this collaboration is mainly focused on Instagram, I'll provide everything necessary to post on this page, so you only need to copy & paste it! However, if many of you share any other social media page where you want to post this collab, I'm open for discussion!</p>
@@ -541,6 +601,33 @@ A huge thank you to @lynn.doesart for creating the gorgeous collage background! 
             }
             document.body.removeChild(textarea);
         }
+
+        // Galerie-Navigation für Buttons (Desktop & Mobile)
+        function scrollGallery(direction) {
+            const track = document.getElementById("galleryTrack");
+            const slide = track.querySelector(".gallery-slide");
+            const step = slide.offsetWidth + 16; // Breite + gap
+            track.scrollBy({ left: direction * step, behavior: "smooth" });
+        }
+
+        // Lightbox öffnen
+        function openLightbox(slideEl) {
+            const img = slideEl.querySelector("img");
+            const badge = slideEl.querySelector(".slide-badge").innerText;
+            document.getElementById("lightboxImg").src = img.src;
+            document.getElementById("lightboxCaption").innerText = badge + " — tap outside to close";
+            document.getElementById("lightbox").classList.add("open");
+            document.body.style.overflow = "hidden"; // Hintergrund-Scroll sperren
+        }
+
+        // Lightbox schließen (Klick auf X oder dunklen Hintergrund)
+        function closeLightbox(event, force = false) {
+            if (force || event.target.id === "lightbox") {
+                document.getElementById("lightbox").classList.remove("open");
+                document.body.style.overflow = "";
+            }
+        }
+
     </script>
 
 </body>
